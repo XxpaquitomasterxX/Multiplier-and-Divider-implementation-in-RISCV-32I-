@@ -50,7 +50,7 @@ README with the full details. This page gives an overview and shows how to run e
 │   │   ├── tb/, tb/unit/        system-level and per-module testbenches
 │   │   ├── sim/                 xsim / Vivado / Verilator scripts, waveform plotting
 │   │   ├── docs/waves/          per-module waveform figures
-│   │   └── README.md            detailed RTL and verification notes (Spanish)
+│   │   └── README.md            detailed RTL and verification notes 
 │   └── README.md                divider details and verification report
 │
 └── README.md                    this file
