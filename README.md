@@ -2,6 +2,10 @@
 
 Proyecto Corto 2 — Digital Systems Design, Tecnológico de Costa Rica.
 
+Students: Daniela Pacheco Naranjo,
+          Maria Paula Ramírez Vílchez,
+          Sebastián Meneses Castillo.
+          
 This repository has the two sequential arithmetic units from Chapter 3 of
 Patterson & Hennessy, *Computer Organization and Design RISC-V Edition* (2nd ed.).
 They were written in SystemVerilog and are meant for simulation.
